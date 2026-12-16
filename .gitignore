@@ -1,0 +1,9 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+*.tfplan
+
+# IMPORTANTE: .terraform.lock.hcl SÍ debe subirse al repositorio
